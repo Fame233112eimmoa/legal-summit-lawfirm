@@ -8,11 +8,11 @@ export const markLogo = '/summit-legal-partner-mark.jpg';
 
 export const firmInfo = {
   address: 'United States, Las Vegas',
-  email: 'summitlegalpartnerss@gmail.com',
+  email: 'summitlegalpartners@gmail.com',
   hours: 'Monday to Friday, 9:00 AM – 5:00 PM PT',
   location: 'United States, Las Vegas',
-  phone: '+1 248 592 4991',
-  phoneLink: 'tel:+12485924991',
+  phone: '+447446328366',
+  phoneLink: 'tel:+447446328366',
 };
 
 export const navigationItems = [
