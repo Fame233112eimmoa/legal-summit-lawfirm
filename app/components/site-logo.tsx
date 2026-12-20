@@ -7,7 +7,8 @@ type SiteLogoProps = {
   href?: string;
   priority?: boolean;
   size?: 'badge' | 'footer' | 'header' | 'hero';
-  variant?: 'mark' | 'wordmark';
+  tone?: 'dark' | 'light';
+  variant?: 'mark' | 'wordmark' | 'compact';
 };
 
 const logoSizes = {
@@ -30,15 +31,45 @@ export default function SiteLogo({
   href = '/',
   priority = false,
   size = 'header',
+  tone = 'dark',
   variant = 'wordmark',
 }: SiteLogoProps) {
   const source = variant === 'mark' ? markLogo : wordmarkLogo;
   const alt = variant === 'mark' ? `${siteName} emblem` : siteName;
 
-  const logo = (
+  const compactLogo = (
+    <div className="inline-flex flex-col items-center">
+      <div className="relative h-[32px] w-[32px] sm:h-[36px] sm:w-[36px]">
+        <Image
+          src={tone === 'light' ? '/legal-summit-mark-white.png' : markLogo}
+          alt=""
+          fill
+          priority={priority}
+          className="object-contain"
+          sizes="36px"
+        />
+      </div>
+      <span
+        className={`mt-1 text-[0.54rem] font-semibold uppercase leading-none tracking-[0.2em] transition-colors duration-300 ${
+          tone === 'light' ? 'text-white' : 'text-[#0b1f3f]'
+        }`}
+      >
+        Legal Summit
+      </span>
+      <span
+        className={`mt-[3px] text-[0.42rem] font-medium uppercase leading-none tracking-[0.34em] transition-colors duration-300 ${
+          tone === 'light' ? 'text-white/70' : 'text-[#4f5b6d]'
+        }`}
+      >
+        Law Firm
+      </span>
+    </div>
+  );
+
+  const logo = variant === 'compact' ? compactLogo : (
     <div
       className={`inline-flex items-center justify-center overflow-hidden ${
-        framed ? 'rounded-[2rem] border border-[#e6dac7] bg-white p-4 shadow-[0_16px_40px_rgba(92,67,37,0.08)]' : ''
+        framed ? 'rounded-[2rem] border border-[#dfe4ec] bg-white p-4 shadow-[0_16px_40px_rgba(11,31,63,0.08)]' : ''
       }`}
     >
       <div className={`relative ${logoSizes[variant][size]}`}>

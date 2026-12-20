@@ -1,16 +1,17 @@
-export const siteName = 'Summit Legal Partner';
+export const siteName = 'Legal Summit Law Firm';
 export const siteTagline = 'Best law firm in the U.S.';
 export const siteDomain = 'https://legalsummitlawfirm.com';
 export const siteDescription =
-  'Summit Legal Partner is a Las Vegas law firm offering premium legal counsel, practical strategy, and dependable representation for businesses, families, and private clients.';
-export const wordmarkLogo = '/summit-legal-partner-wordmark.jpg';
-export const markLogo = '/summit-legal-partner-mark.jpg';
+  'Legal Summit Law Firm is a UK-founded law firm with offices across the United States, offering premium legal counsel, practical strategy, and dependable representation for businesses, families, and private clients.';
+export const wordmarkLogo = '/legal-summit-wordmark.png';
+export const markLogo = '/legal-summit-mark.png';
+export const fullLogo = '/legal-summit-logo-full.png';
 
 export const firmInfo = {
-  address: 'United States, Las Vegas',
-  email: 'summitlegalpartners@gmail.com',
+  address: 'London, United Kingdom',
+  email: 'legalsummitlawfirm@gmail.com',
   hours: 'Monday to Friday, 9:00 AM – 5:00 PM PT',
-  location: 'United States, Las Vegas',
+  location: 'United Kingdom & United States',
   phone: '+447446328366',
   phoneLink: 'tel:+447446328366',
 };
@@ -27,44 +28,30 @@ export const navigationItems = [
 
 export const officeLocations = [
   {
+    city: 'London',
+    state: 'United Kingdom',
+    type: 'Headquarters',
+    coverage: 'The firm’s founding office, leading strategy, client standards, and international matters.',
+    note: 'Head office and central client intake team.',
+  },
+  {
     city: 'Las Vegas',
     state: 'Nevada',
-    type: 'Headquarters',
+    type: 'U.S. Branch',
     coverage: 'Serving Las Vegas, Henderson, Summerlin, and the wider Clark County market.',
-    note: 'Primary office and central client intake team.',
-  },
-  {
-    city: 'Arlington',
-    state: 'Virginia',
-    type: 'Consultation Office',
-    coverage: 'Supporting Northern Virginia, Washington metro, and surrounding corporate and private matters.',
     note: 'In-person meetings available by appointment.',
-  },
-  {
-    city: 'Atlanta',
-    state: 'Georgia',
-    type: 'Regional Office',
-    coverage: 'Serving Atlanta metro clients with business, private, and strategic legal support.',
-    note: 'Appointments coordinated through the central client team.',
   },
   {
     city: 'Chicago',
     state: 'Illinois',
-    type: 'Regional Office',
+    type: 'U.S. Branch',
     coverage: 'Serving clients across downtown Chicago and the wider Cook County business corridor.',
     note: 'Available for scheduled consultations and ongoing matter support.',
   },
   {
-    city: 'Dallas',
-    state: 'Texas',
-    type: 'Consultation Office',
-    coverage: 'Supporting Dallas-Fort Worth clients with structured legal counsel and responsive guidance.',
-    note: 'By-appointment access for private and business consultations.',
-  },
-  {
     city: 'Los Angeles',
     state: 'California',
-    type: 'Regional Office',
+    type: 'U.S. Branch',
     coverage: 'Serving Los Angeles metro clients requiring discreet, high-touch legal coordination.',
     note: 'Coordinated through the firm’s national intake team.',
   },
@@ -140,7 +127,7 @@ export const testimonialItems = [
   },
   {
     quote:
-      'Summit Legal Partner delivered the kind of calm, premium legal support you hope for when the stakes are real.',
+      'Legal Summit Law Firm delivered the kind of calm, premium legal support you hope for when the stakes are real.',
     name: 'Monica Ellis',
     location: 'United States, Henderson',
   },
@@ -153,9 +140,9 @@ export const faqItems = [
       'Call, email, or use the consultation form and our team will help arrange the most suitable time for an initial conversation.',
   },
   {
-    question: 'Do you only work with clients in Las Vegas?',
+    question: 'Do you only work with clients in the UK?',
     answer:
-      'No. We serve clients across the Las Vegas valley and can discuss select matters in other U.S. markets when appropriate.',
+      'No. The firm was founded in the United Kingdom and also serves U.S. clients through our branches in Las Vegas, Chicago, and Los Angeles.',
   },
   {
     question: 'Will my matter be handled confidentially?',
@@ -171,9 +158,9 @@ export const faqItems = [
 
 export const teamMembers = [
   {
-    name: 'Mark Webb',
+    name: 'Craig Boal',
     role: 'Head of the Firm',
-    bio: 'Leads Summit Legal Partner with direct oversight on legal strategy, client service standards, and the overall direction of the firm.',
+    bio: 'Leads Legal Summit Law Firm with direct oversight on legal strategy, client service standards, and the overall direction of the firm.',
   },
   {
     name: 'Jeffery Wells',
@@ -181,26 +168,16 @@ export const teamMembers = [
     bio: 'Supports complex matters with measured legal analysis, practical recommendations, and disciplined preparation.',
   },
   {
-    name: 'George Mensah',
-    role: 'Case Strategy Lead',
-    bio: 'Coordinates matter planning, document flow, and day-to-day progress so client work stays organized and forward-moving.',
-  },
-  {
     name: 'Agnes Rail',
     role: 'Client Relations Director',
     bio: 'Manages communication, scheduling, and high-touch client support with professionalism and close attention to detail.',
-  },
-  {
-    name: 'Jacob Odonkor',
-    role: 'Operations & Matter Support',
-    bio: 'Keeps internal workflows, file operations, and client service logistics running smoothly behind the scenes.',
   },
 ] as const;
 
 export const stats = [
   ['24h', 'Average reply window'],
   ['Direct', 'Partner access'],
-  ['U.S.', 'Home market'],
+  ['UK & U.S.', 'Cross-border reach'],
   ['Private', 'Confidential counsel'],
 ] as const;
 

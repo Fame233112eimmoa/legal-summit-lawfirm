@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import SiteFooter from './components/site-footer';
 import SiteHeader from './components/site-header';
-import { firmInfo, siteDescription, siteDomain, siteName, wordmarkLogo } from './lib/site-data';
+import { firmInfo, siteDescription, siteDomain, siteName, fullLogo } from './lib/site-data';
 import './globals.css';
 
 const legalServiceSchema = {
@@ -9,16 +9,15 @@ const legalServiceSchema = {
   '@type': 'LegalService',
   name: siteName,
   url: siteDomain,
-  logo: `${siteDomain}${wordmarkLogo}`,
+  logo: `${siteDomain}${fullLogo}`,
   telephone: firmInfo.phoneLink.replace('tel:', ''),
   email: firmInfo.email,
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Las Vegas',
-    addressRegion: 'NV',
-    addressCountry: 'US',
+    addressLocality: 'London',
+    addressCountry: 'GB',
   },
-  areaServed: 'United States',
+  areaServed: ['United Kingdom', 'United States'],
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -34,16 +33,15 @@ const organizationSchema = {
   '@type': 'Organization',
   name: siteName,
   url: siteDomain,
-  logo: `${siteDomain}${wordmarkLogo}`,
+  logo: `${siteDomain}${fullLogo}`,
   telephone: firmInfo.phoneLink.replace('tel:', ''),
   email: firmInfo.email,
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Las Vegas',
-    addressRegion: 'NV',
-    addressCountry: 'US',
+    addressLocality: 'London',
+    addressCountry: 'GB',
   },
-  areaServed: 'United States',
+  areaServed: ['United Kingdom', 'United States'],
 };
 
 const websiteSchema = {
@@ -57,7 +55,7 @@ const websiteSchema = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteDomain),
   title: {
-    default: `${siteName} | Las Vegas Law Firm`,
+    default: `${siteName} | UK & U.S. Law Firm`,
     template: `%s | ${siteName}`,
   },
   description: siteDescription,

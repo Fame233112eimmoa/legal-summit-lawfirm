@@ -10,11 +10,11 @@
   --site-surface-strong: #ffffff;
   --site-line: #ececec;
   --site-line-strong: #dddddd;
-  --site-text: #19140f;
-  --site-muted: #5f5245;
-  --site-soft: #897865;
-  --site-accent: #be9761;
-  --site-accent-deep: #9b7440;
+  --site-text: #0e1a30;
+  --site-muted: #4f5b6d;
+  --site-soft: #7c8798;
+  --site-accent: #0b1f3f;
+  --site-accent-deep: #1c3767;
 }
 
 html {
@@ -48,17 +48,17 @@ a {
 }
 
 ::selection {
-  background: rgba(190, 151, 97, 0.2);
+  background: rgba(44, 74, 124, 0.15);
   color: var(--site-text);
 }
 
 @layer components {
   .section-label {
-    @apply text-xs font-semibold uppercase tracking-[0.3em] text-[#a77a42];
+    @apply text-xs font-semibold uppercase tracking-[0.3em] text-[#2c4a7c];
   }
 
   .site-pill {
-    @apply inline-flex items-center rounded-full border border-[#e5e5e5] bg-white px-4 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.24em] text-[#6b5847] shadow-[0_10px_28px_rgba(17,24,39,0.05)];
+    @apply inline-flex items-center rounded-full border border-[#e5e5e5] bg-white px-4 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.24em] text-[#5f6b7d] shadow-[0_10px_28px_rgba(17,24,39,0.05)];
   }
 
   .site-card {
@@ -84,15 +84,15 @@ a {
   }
 
   .site-button-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-[#be9761] px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.14em] text-white transition duration-200 hover:bg-[#9b7440];
+    @apply inline-flex items-center justify-center rounded-full bg-[#0b1f3f] px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.14em] text-white transition duration-200 hover:bg-[#1c3767];
   }
 
   .site-button-secondary {
-    @apply inline-flex items-center justify-center rounded-full border border-[#dfdfdf] bg-white px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.14em] text-[#251c14] transition duration-200 hover:border-[#be9761] hover:text-[#9b7440];
+    @apply inline-flex items-center justify-center rounded-full border border-[#dfdfdf] bg-white px-6 py-3.5 text-sm font-semibold uppercase tracking-[0.14em] text-[#14223b] transition duration-200 hover:border-[#0b1f3f] hover:text-[#1c3767];
   }
 
   .site-input {
-    @apply w-full rounded-[1.35rem] border border-[#e5e5e5] bg-white px-4 py-3 text-[#1b140d] outline-none transition placeholder:text-[#94826d] focus:border-[#be9761] focus:ring-2 focus:ring-[#be9761]/15;
+    @apply w-full rounded-[1.35rem] border border-[#e5e5e5] bg-white px-4 py-3 text-[#0e1a30] outline-none transition placeholder:text-[#8a93a3] focus:border-[#0b1f3f] focus:ring-2 focus:ring-[#0b1f3f]/15;
   }
 
   .site-text-muted {

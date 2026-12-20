@@ -71,7 +71,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="site-card-solid rounded-[2rem] p-8 text-left sm:p-10">
       <div className="grid gap-6 sm:grid-cols-2">
         <label className="space-y-2">
-          <span className="text-sm font-semibold text-[#3d3128]">Full Name</span>
+          <span className="text-sm font-semibold text-[#2b3648]">Full Name</span>
           <input
             required
             autoComplete="name"
@@ -85,7 +85,7 @@ export default function ContactForm() {
         </label>
 
         <label className="space-y-2">
-          <span className="text-sm font-semibold text-[#3d3128]">Email Address</span>
+          <span className="text-sm font-semibold text-[#2b3648]">Email Address</span>
           <input
             required
             autoComplete="email"
@@ -99,7 +99,7 @@ export default function ContactForm() {
         </label>
 
         <label className="space-y-2">
-          <span className="text-sm font-semibold text-[#3d3128]">Phone Number</span>
+          <span className="text-sm font-semibold text-[#2b3648]">Phone Number</span>
           <input
             autoComplete="tel"
             name="phone"
@@ -112,7 +112,7 @@ export default function ContactForm() {
         </label>
 
         <label className="space-y-2">
-          <span className="text-sm font-semibold text-[#3d3128]">Practice Area</span>
+          <span className="text-sm font-semibold text-[#2b3648]">Practice Area</span>
           <select
             required
             name="practiceArea"
@@ -130,7 +130,7 @@ export default function ContactForm() {
       </div>
 
       <label className="mt-6 block space-y-2">
-        <span className="text-sm font-semibold text-[#3d3128]">How can we help?</span>
+        <span className="text-sm font-semibold text-[#2b3648]">How can we help?</span>
         <textarea
           required
           name="message"

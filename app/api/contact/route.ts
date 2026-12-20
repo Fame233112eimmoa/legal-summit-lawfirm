@@ -51,7 +51,7 @@ export async function POST(request: Request) {
     );
   }
 
-  console.info('Summit Legal Partner contact enquiry received', {
+  console.info('Legal Summit Law Firm contact enquiry received', {
     fullName,
     email,
     phone,
