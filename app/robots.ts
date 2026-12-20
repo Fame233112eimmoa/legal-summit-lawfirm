@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
+import { siteDomain } from './lib/site-data';
 
-const baseUrl = 'https://legalsummitlawfirm.com';
+const baseUrl = siteDomain;
 
 export default function robots(): MetadataRoute.Robots {
   return {

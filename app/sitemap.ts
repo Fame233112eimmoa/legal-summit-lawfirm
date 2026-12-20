@@ -1,7 +1,8 @@
 import type { MetadataRoute } from 'next';
+import { siteDomain } from './lib/site-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://legalsummitlawfirm.com';
+  const baseUrl = siteDomain;
 
   return [
     { url: `${baseUrl}/`, lastModified: new Date(), changeFrequency: 'weekly', priority: 1 },

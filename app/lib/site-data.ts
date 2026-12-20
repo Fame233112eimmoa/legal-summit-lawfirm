@@ -1,6 +1,6 @@
 export const siteName = 'Legal Summit Law Firm';
 export const siteTagline = 'Best law firm in the U.S.';
-export const siteDomain = 'https://legalsummitlawfirm.com';
+export const siteDomain = 'https://www.legalsummitlawfirm.com';
 export const siteDescription =
   'Legal Summit Law Firm is a UK-founded law firm with offices across the United States, offering premium legal counsel, practical strategy, and dependable representation for businesses, families, and private clients.';
 export const wordmarkLogo = '/legal-summit-wordmark.png';
